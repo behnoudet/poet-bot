@@ -11,7 +11,7 @@
 
 [![شروع در تلگرام](https://img.shields.io/badge/Telegram-%40PoeettBot-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/PoeettBot)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare)](https://workers.cloudflare.com)
-[![نسخه](https://img.shields.io/badge/version-2.2.0-7c5cff?style=for-the-badge)](https://github.com/behnoudet/poet-bot/releases/latest)
+[![نسخه](https://img.shields.io/badge/version-2.4.1-7c5cff?style=for-the-badge)](https://github.com/behnoudet/poet-bot/releases/latest)
 
 </div>
 
